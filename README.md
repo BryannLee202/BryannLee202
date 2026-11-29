@@ -82,16 +82,16 @@
 
 | 🕒 Thời gian (GMT+7) | Hoạt động |
 | :--- | :--- |
-| 10:54 29-11 | 🔨 Pushed to [BryannLee202/App_ITS](https://github.com/BryannLee202/App_ITS) `main`: feat(admin): Hoan thien 6 chuc nang Quan tri vien (CRUD xe, duyet/tu ... ([`6e2f68f`](https://github.com/BryannLee202/App_ITS/commit/6e2f68f59fe09a434f86a57e5b3b5ba3cea2a832)) |
-| 20:14 27-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: xuất sổ tay nhận diện linh kiện iot và hướng dẫn lắp đặt ra file word ([`67c3187`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/67c3187c97eb52d0ce49fbe8a5eb68df58eb77fc)) |
-| 14:03 25-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: gộp nhánh quản lý buồng nuôi và quản trị người dùng từ pr 19 ([`ecb2f4e`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/ecb2f4e8f58a5094a95302e9068dab16fe53d722)) |
-| 07:15 24-11 | 🔨 Pushed to [BryannLee202/App_ITS](https://github.com/BryannLee202/App_ITS) `main`: docs: restructure Chapter 7 with Black-box testing methodologies (EP,... ([`45ddc6a`](https://github.com/BryannLee202/App_ITS/commit/45ddc6af458f4205a34254c8c26b0926fa6a0014)) |
-| 07:06 24-11 | 🔨 Pushed to [BryannLee202/App_ITS](https://github.com/BryannLee202/App_ITS) `main`: docs: modernize README with SEAL\_HACKATHON editorial style, badges, f... ([`b76f24a`](https://github.com/BryannLee202/App_ITS/commit/b76f24a8a5fd123ee42117b5a531eae628ebb916)) |
-| 06:25 24-11 | 🔨 Pushed to [BryannLee202/App_ITS](https://github.com/BryannLee202/App_ITS) `main`: ui: toi uu giao dien Dang nhap hien dai gon gang voi lien ket Quen ma... ([`12af9cb`](https://github.com/BryannLee202/App_ITS/commit/12af9cbf3f650dbc59939aa9c37820ad567537b3)) |
-| 08:18 23-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: tối ưu giữ lại duy nhất một nút đăng nhập google gọn gàng ([`75290ed`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/75290ed7cc26d4f4d3c0e428f3a4da8994b1d78c)) |
-| 08:14 23-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: cập nhật nút đăng nhập google chính thức kèm client id ([`72f9d49`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/72f9d49398d594ac6d0a093fd113c05cc5a4cece)) |
-| 07:50 23-11 | 🍴 Forked [khanh020905/my-office](https://github.com/khanh020905/my-office) |
-| 07:50 23-11 | ⭐ Starred [khanh020905/my-office](https://github.com/khanh020905/my-office) |
+| 01:05 30-11 | 🗣 Commented on [#36](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/36#issuecomment-7260206092) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 01:05 30-11 | 🗣 Commented on [#33](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/33#issuecomment-7260205815) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 01:05 30-11 | 🗣 Commented on [#31](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/31#issuecomment-7260205561) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 01:05 30-11 | 🗣 Commented on [#35](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/35#issuecomment-7260205381) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 01:05 30-11 | 🗣 Commented on [#34](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/34#issuecomment-7260205077) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 01:05 30-11 | 🗣 Commented on [#32](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/32#issuecomment-7260204737) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 23:45 29-11 | ❌ Closed PR [#36](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/36) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 23:40 29-11 | ❌ Closed PR [#35](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/35) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 23:37 29-11 | ❌ Closed PR [#34](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/34) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 23:26 29-11 | ❌ Closed PR [#33](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/33) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 <!--END_SECTION:activity-->
 
 <hr/>
