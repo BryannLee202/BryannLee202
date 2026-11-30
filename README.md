@@ -82,6 +82,7 @@
 
 | 🕒 Thời gian (GMT+7) | Hoạt động |
 | :--- | :--- |
+| 01:34 30-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: tích hợp kịch bản kiểm thử tự động ứng dụng di động vào bộ kiểm thử tổng ([`985754a`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/985754a2b066107e75c7d1844bd557ae897ac73e)) |
 | 01:05 30-11 | 🗣 Commented on [#36](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/36#issuecomment-7260206092) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 | 01:05 30-11 | 🗣 Commented on [#33](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/33#issuecomment-7260205815) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 | 01:05 30-11 | 🗣 Commented on [#31](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/31#issuecomment-7260205561) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
@@ -91,7 +92,6 @@
 | 23:45 29-11 | ❌ Closed PR [#36](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/36) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 | 23:40 29-11 | ❌ Closed PR [#35](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/35) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 | 23:37 29-11 | ❌ Closed PR [#34](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/34) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
-| 23:26 29-11 | ❌ Closed PR [#33](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/33) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 <!--END_SECTION:activity-->
 
 <hr/>
