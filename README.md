@@ -82,6 +82,8 @@
 
 | 🕒 Thời gian (GMT+7) | Hoạt động |
 | :--- | :--- |
+| 20:03 04-12 | ⭐ Starred [mlacademyai/Machine-Learning-Roadmap](https://github.com/mlacademyai/Machine-Learning-Roadmap) |
+| 20:02 04-12 | ⭐ Starred [aadi1011/AI-ML-Roadmap-from-scratch](https://github.com/aadi1011/AI-ML-Roadmap-from-scratch) |
 | 08:22 30-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: bổ sung tài liệu thuyết trình và hướng dẫn demo chi tiết từ a tới z ([`b3d709e`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/b3d709e6ae51ffe620e5793518b191c114b22356)) |
 | 01:34 30-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: tích hợp kịch bản kiểm thử tự động ứng dụng di động vào bộ kiểm thử tổng ([`985754a`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/985754a2b066107e75c7d1844bd557ae897ac73e)) |
 | 01:05 30-11 | 🗣 Commented on [#36](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/36#issuecomment-7260206092) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
@@ -90,8 +92,6 @@
 | 01:05 30-11 | 🗣 Commented on [#35](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/35#issuecomment-7260205381) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 | 01:05 30-11 | 🗣 Commented on [#34](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/34#issuecomment-7260205077) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 | 01:05 30-11 | 🗣 Commented on [#32](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/32#issuecomment-7260204737) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
-| 23:50 29-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: tối ưu mở modal đăng nhập tức thì và đồng bộ chờ backend khởi động ([`df2da84`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/df2da8438f99b3ad15a18ca2e7246136bf08c2cc)) |
-| 23:45 29-11 | ❌ Closed PR [#36](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/36) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
 <!--END_SECTION:activity-->
 
 <hr/>
