@@ -78,7 +78,7 @@
 
 ### ⚡ Recent Activity & Commits
 <!--START_SECTION:activity-->
-> 📈 **26** commits trong 7 ngày qua · **2054** commits trong 12 tháng · **2198** contributions
+> 📈 **2** commits trong 7 ngày qua · **2054** commits trong 12 tháng · **2198** contributions
 
 | 🕒 Thời gian (GMT+7) | Hoạt động |
 | :--- | :--- |
