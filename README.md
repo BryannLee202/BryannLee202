@@ -87,11 +87,11 @@
 | 20:41 04-12 | ⭐ Starred [Atoll92/agent-standup](https://github.com/Atoll92/agent-standup) |
 | 20:03 04-12 | ⭐ Starred [mlacademyai/Machine-Learning-Roadmap](https://github.com/mlacademyai/Machine-Learning-Roadmap) |
 | 20:02 04-12 | ⭐ Starred [aadi1011/AI-ML-Roadmap-from-scratch](https://github.com/aadi1011/AI-ML-Roadmap-from-scratch) |
-| 08:22 30-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: bổ sung tài liệu thuyết trình và hướng dẫn demo chi tiết từ a tới z ([`b3d709e`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/b3d709e6ae51ffe620e5793518b191c114b22356)) |
-| 01:34 30-11 | 🔨 Pushed to [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) `main`: tích hợp kịch bản kiểm thử tự động ứng dụng di động vào bộ kiểm thử tổng ([`985754a`](https://github.com/BryannLee202/QUAN_TRI_CSDL/commit/985754a2b066107e75c7d1844bd557ae897ac73e)) |
-| 01:05 30-11 | 🗣 Commented on [#36](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/36#issuecomment-7260206092) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
-| 01:05 30-11 | 🗣 Commented on [#33](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/33#issuecomment-7260205815) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
-| 01:05 30-11 | 🗣 Commented on [#31](https://github.com/BryannLee202/QUAN_TRI_CSDL/pull/31#issuecomment-7260205561) in [BryannLee202/QUAN_TRI_CSDL](https://github.com/BryannLee202/QUAN_TRI_CSDL) |
+| 08:22 30-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: bổ sung tài liệu thuyết trình và hướng dẫn demo chi tiết từ a tới z ([`b3d709e`](https://github.com/BryannLee202/MushroomCloud/commit/b3d709e6ae51ffe620e5793518b191c114b22356)) |
+| 01:34 30-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: tích hợp kịch bản kiểm thử tự động ứng dụng di động vào bộ kiểm thử tổng ([`985754a`](https://github.com/BryannLee202/MushroomCloud/commit/985754a2b066107e75c7d1844bd557ae897ac73e)) |
+| 01:05 30-11 | 🗣 Commented on [#36](https://github.com/BryannLee202/MushroomCloud/pull/36#issuecomment-7260206092) in [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) |
+| 01:05 30-11 | 🗣 Commented on [#33](https://github.com/BryannLee202/MushroomCloud/pull/33#issuecomment-7260205815) in [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) |
+| 01:05 30-11 | 🗣 Commented on [#31](https://github.com/BryannLee202/MushroomCloud/pull/31#issuecomment-7260205561) in [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) |
 <!--END_SECTION:activity-->
 
 <hr/>
