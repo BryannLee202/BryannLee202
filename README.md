@@ -82,6 +82,7 @@
 
 | 🕒 Thời gian (GMT+7) | Hoạt động |
 | :--- | :--- |
+| 13:52 17-12 | ⭐ Starred [nilbuild/git-standup](https://github.com/nilbuild/git-standup) |
 | 08:05 13-12 | 🍴 Forked [thebigseadev/shanflow](https://github.com/thebigseadev/shanflow) |
 | 08:05 13-12 | ⭐ Starred [thebigseadev/shanflow](https://github.com/thebigseadev/shanflow) |
 | 20:41 04-12 | ⭐ Starred [Atoll92/agent-standup](https://github.com/Atoll92/agent-standup) |
@@ -91,7 +92,6 @@
 | 01:34 30-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: tích hợp kịch bản kiểm thử tự động ứng dụng di động vào bộ kiểm thử tổng ([`985754a`](https://github.com/BryannLee202/MushroomCloud/commit/985754a2b066107e75c7d1844bd557ae897ac73e)) |
 | 01:05 30-11 | 🗣 Commented on [#36](https://github.com/BryannLee202/MushroomCloud/pull/36#issuecomment-7260206092) in [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) |
 | 01:05 30-11 | 🗣 Commented on [#33](https://github.com/BryannLee202/MushroomCloud/pull/33#issuecomment-7260205815) in [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) |
-| 01:05 30-11 | 🗣 Commented on [#31](https://github.com/BryannLee202/MushroomCloud/pull/31#issuecomment-7260205561) in [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) |
 <!--END_SECTION:activity-->
 
 <hr/>
