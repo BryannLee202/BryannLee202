@@ -91,7 +91,7 @@
 | 20:02 04-12 | ⭐ Starred [aadi1011/AI-ML-Roadmap-from-scratch](https://github.com/aadi1011/AI-ML-Roadmap-from-scratch) |
 | 08:22 30-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: bổ sung tài liệu thuyết trình và hướng dẫn demo chi tiết từ a tới z ([`b3d709e`](https://github.com/BryannLee202/MushroomCloud/commit/b3d709e6ae51ffe620e5793518b191c114b22356)) |
 | 01:34 30-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: tích hợp kịch bản kiểm thử tự động ứng dụng di động vào bộ kiểm thử tổng ([`985754a`](https://github.com/BryannLee202/MushroomCloud/commit/985754a2b066107e75c7d1844bd557ae897ac73e)) |
-| 01:05 30-11 | 🗣 Commented on [#36](https://github.com/BryannLee202/MushroomCloud/pull/36#issuecomment-7260206092) in [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) |
+| 23:50 29-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: tối ưu mở modal đăng nhập tức thì và đồng bộ chờ backend khởi động ([`df2da84`](https://github.com/BryannLee202/MushroomCloud/commit/df2da8438f99b3ad15a18ca2e7246136bf08c2cc)) |
 <!--END_SECTION:activity-->
 
 <hr/>
