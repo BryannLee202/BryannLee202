@@ -89,9 +89,7 @@
 | 20:41 04-12 | ⭐ Starred [Atoll92/agent-standup](https://github.com/Atoll92/agent-standup) |
 | 20:03 04-12 | ⭐ Starred [mlacademyai/Machine-Learning-Roadmap](https://github.com/mlacademyai/Machine-Learning-Roadmap) |
 | 20:02 04-12 | ⭐ Starred [aadi1011/AI-ML-Roadmap-from-scratch](https://github.com/aadi1011/AI-ML-Roadmap-from-scratch) |
-| 08:22 30-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: bổ sung tài liệu thuyết trình và hướng dẫn demo chi tiết từ a tới z ([`b3d709e`](https://github.com/BryannLee202/MushroomCloud/commit/b3d709e6ae51ffe620e5793518b191c114b22356)) |
 | 23:50 29-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: tối ưu mở modal đăng nhập tức thì và đồng bộ chờ backend khởi động ([`df2da84`](https://github.com/BryannLee202/MushroomCloud/commit/df2da8438f99b3ad15a18ca2e7246136bf08c2cc)) |
-| 23:02 29-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: tự động dọn dẹp cache build cũ trong file chạy hệ thống ([`a37d795`](https://github.com/BryannLee202/MushroomCloud/commit/a37d79540e97666d361209fcf7ee5d5f36e8249c)) |
 <!--END_SECTION:activity-->
 
 <hr/>
