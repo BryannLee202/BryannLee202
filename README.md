@@ -89,7 +89,6 @@
 | 20:41 04-12 | ⭐ Starred [Atoll92/agent-standup](https://github.com/Atoll92/agent-standup) |
 | 20:03 04-12 | ⭐ Starred [mlacademyai/Machine-Learning-Roadmap](https://github.com/mlacademyai/Machine-Learning-Roadmap) |
 | 20:02 04-12 | ⭐ Starred [aadi1011/AI-ML-Roadmap-from-scratch](https://github.com/aadi1011/AI-ML-Roadmap-from-scratch) |
-| 23:50 29-11 | 🔨 Pushed to [BryannLee202/MushroomCloud](https://github.com/BryannLee202/MushroomCloud) `main`: tối ưu mở modal đăng nhập tức thì và đồng bộ chờ backend khởi động ([`df2da84`](https://github.com/BryannLee202/MushroomCloud/commit/df2da8438f99b3ad15a18ca2e7246136bf08c2cc)) |
 <!--END_SECTION:activity-->
 
 <hr/>
